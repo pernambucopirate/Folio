@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📖 Folio
+<img src="docs/icon.png" alt="Folio" width="140" height="140">
+
+# Folio
 
 **Rastreador de leituras para Android, gratuito e de código aberto: progresso pela porcentagem de páginas, estatísticas que motivam, modo foco e muito mais.**
 

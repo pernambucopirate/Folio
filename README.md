@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📖 Folio
+<img src="docs/icon.png" alt="Folio" width="140" height="140">
+
+# Folio
 
 **A free, open-source reading tracker for Android: progress by percentage of pages, motivating stats, focus mode and much more.**
 
