@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — 严格专注模式</string>
+    <string name="focus_service_description">在严格专注期间，当其他应用被打开时，Folio 会把你带回书本。它只检查前台是哪个应用，不会读取或保存屏幕内容。专注以外的时间，它什么也不做。</string>
+    <string name="widget_description">连续记录、今日目标和当前书籍进度，并带有增加页数的按钮。</string>
+    <string name="widget_label">Folio — 阅读</string>
+</resources>

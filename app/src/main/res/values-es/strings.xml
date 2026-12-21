@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — Modo enfoque estricto</string>
+    <string name="focus_service_description">Durante una sesión de enfoque estricto, Folio te devuelve al libro cuando se abre otra app. Solo comprueba qué app está en primer plano; no lee ni guarda el contenido de la pantalla. Fuera de las sesiones, no hace nada.</string>
+    <string name="widget_description">Racha, meta del día y progreso del libro actual, con botones para sumar páginas.</string>
+    <string name="widget_label">Folio — lectura</string>
+</resources>

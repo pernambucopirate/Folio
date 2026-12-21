@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — سخت فوکس موڈ</string>
+    <string name="focus_service_description">سخت فوکس سیشن کے دوران کوئی دوسری ایپ کھلنے پر Folio آپ کو کتاب پر واپس لے آتا ہے۔ یہ صرف یہ دیکھتا ہے کہ سامنے کون سی ایپ ہے؛ اسکرین کا مواد نہ پڑھتا ہے نہ محفوظ کرتا ہے۔ سیشن کے باہر یہ کچھ نہیں کرتا۔</string>
+    <string name="widget_description">سلسلہ، آج کا ہدف اور موجودہ کتاب کی پیش رفت، صفحات شامل کرنے کے بٹنوں کے ساتھ۔</string>
+    <string name="widget_label">Folio — مطالعہ</string>
+</resources>

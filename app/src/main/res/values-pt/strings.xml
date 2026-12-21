@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — Modo foco pesado</string>
+    <string name="focus_service_description">Durante uma sessão de foco pesado, o Folio traz você de volta ao livro quando outro app é aberto. Ele só verifica qual app está em primeiro plano; não lê nem guarda o conteúdo da tela. Fora das sessões, não faz nada.</string>
+    <string name="widget_description">Sequência, meta do dia e progresso do livro atual, com botões para somar páginas.</string>
+    <string name="widget_label">Folio — leitura</string>
+</resources>

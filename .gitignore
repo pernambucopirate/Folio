@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/app/release/
+*.apk
+*.aab
+# Chaves de assinatura (nunca envie para o GitHub)
+keystore.properties
+*.jks
+*.keystore

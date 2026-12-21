@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — Режим строгого фокуса</string>
+    <string name="focus_service_description">Во время сессии строгого фокуса Folio возвращает вас к книге, когда открывается другое приложение. Он лишь проверяет, какое приложение на переднем плане; содержимое экрана не читается и не сохраняется. Вне сессий служба ничего не делает.</string>
+    <string name="widget_description">Серия, дневная цель и прогресс текущей книги с кнопками для добавления страниц.</string>
+    <string name="widget_label">Folio — чтение</string>
+</resources>

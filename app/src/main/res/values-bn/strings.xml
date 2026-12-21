@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — কঠোর ফোকাস মোড</string>
+    <string name="focus_service_description">কঠোর ফোকাস সেশনের সময় অন্য কোনো অ্যাপ খুললে Folio আপনাকে বইয়ে ফিরিয়ে আনে। এটি শুধু দেখে সামনে কোন অ্যাপ আছে; স্ক্রিনের বিষয়বস্তু পড়ে না বা সংরক্ষণ করে না। সেশনের বাইরে এটি কিছুই করে না।</string>
+    <string name="widget_description">ধারা, আজকের লক্ষ্য ও বর্তমান বইয়ের অগ্রগতি, পাতা যোগ করার বোতামসহ।</string>
+    <string name="widget_label">Folio — পড়া</string>
+</resources>

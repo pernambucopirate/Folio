@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — وضع التركيز الصارم</string>
+    <string name="focus_service_description">أثناء جلسة التركيز الصارم، يعيدك Folio إلى كتابك عند فتح تطبيق آخر. يتحقق فقط من التطبيق الظاهر في المقدمة؛ ولا يقرأ محتوى الشاشة ولا يحفظه. خارج الجلسات لا يفعل شيئًا.</string>
+    <string name="widget_description">السلسلة وهدف اليوم وتقدّم الكتاب الحالي، مع أزرار لإضافة الصفحات.</string>
+    <string name="widget_label">Folio — القراءة</string>
+</resources>

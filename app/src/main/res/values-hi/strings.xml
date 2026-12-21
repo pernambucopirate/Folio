@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — सख़्त फ़ोकस मोड</string>
+    <string name="focus_service_description">सख़्त फ़ोकस सत्र के दौरान, कोई दूसरा ऐप खुलने पर Folio आपको किताब पर वापस ले आता है। यह सिर्फ़ जाँचता है कि सामने कौन-सा ऐप है; स्क्रीन की सामग्री न पढ़ता है न सहेजता है। सत्र के बाहर यह कुछ नहीं करता।</string>
+    <string name="widget_description">सिलसिला, आज का लक्ष्य और मौजूदा किताब की प्रगति, पन्ने जोड़ने के बटनों के साथ।</string>
+    <string name="widget_label">Folio — पठन</string>
+</resources>

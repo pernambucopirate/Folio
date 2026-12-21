@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Folio</string>
+    <string name="focus_service_label">Folio — Strict focus mode</string>
+    <string name="focus_service_description">During a strict focus session, Folio brings you back to your book when another app is opened. It only checks which app is in the foreground; it does not read or store screen content. Outside sessions, it does nothing.</string>
+    <string name="widget_description">Streak, daily goal and progress of your current book, with buttons to add pages.</string>
+    <string name="widget_label">Folio — reading</string>
+</resources>

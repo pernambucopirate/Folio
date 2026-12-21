@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="focus_service_label">Folio — Mode concentration stricte</string>
+    <string name="focus_service_description">Pendant une session de concentration stricte, Folio vous ramène à votre livre quand une autre app est ouverte. Il vérifie seulement quelle app est au premier plan ; il ne lit ni n’enregistre le contenu de l’écran. En dehors des sessions, il ne fait rien.</string>
+    <string name="widget_description">Série, objectif du jour et progression du livre en cours, avec des boutons pour ajouter des pages.</string>
+    <string name="widget_label">Folio — lecture</string>
+</resources>
