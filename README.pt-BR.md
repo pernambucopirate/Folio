@@ -23,6 +23,21 @@ que impede o celular de roubar o seu tempo de leitura.
 
 > Eu criei este projeto para mim e, após usá-lo, decidi compartilhá-lo com os outros. Obrigado por usá-lo.
 
+## 📸 Capturas de tela
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Início"><br><b>Início</b><br>Sequência, meta do dia e leituras atuais</td>
+    <td align="center"><img src="docs/screenshots/shelf.png" width="200" alt="Estante"><br><b>Estante</b><br>Capas, progresso e filtros</td>
+    <td align="center"><img src="docs/screenshots/book.png" width="200" alt="Progresso"><br><b>Progresso</b><br>Porcentagem, ritmo e plano de leitura</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Estatísticas"><br><b>Estatísticas</b><br>Gêneros por páginas e hábitos</td>
+    <td align="center"><img src="docs/screenshots/achievements.png" width="200" alt="Conquistas"><br><b>Conquistas</b><br>89 medalhas e níveis de leitor</td>
+    <td align="center"><img src="docs/screenshots/achievement-popup.png" width="200" alt="Conquista desbloqueada"><br><b>Desbloqueios</b><br>Uma comemoração ao atingir a meta</td>
+  </tr>
+</table>
+
 ## ✨ Funcionalidades
 
 ### 📚 Estante

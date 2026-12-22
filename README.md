@@ -24,6 +24,21 @@ focus mode that keeps your phone from stealing your reading time.
 
 > I created this project for myself and, after using it, decided to share it with others. Thank you for using it.
 
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Home"><br><b>Home</b><br>Streak, daily goal and reading now</td>
+    <td align="center"><img src="docs/screenshots/shelf.png" width="200" alt="Shelf"><br><b>Shelf</b><br>Covers, progress and filters</td>
+    <td align="center"><img src="docs/screenshots/book.png" width="200" alt="Book progress"><br><b>Progress</b><br>Percentage, pace and reading plan</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Stats"><br><b>Stats</b><br>Top genres by pages and habits</td>
+    <td align="center"><img src="docs/screenshots/achievements.png" width="200" alt="Achievements"><br><b>Achievements</b><br>89 badges and reader levels</td>
+    <td align="center"><img src="docs/screenshots/achievement-popup.png" width="200" alt="Achievement unlocked"><br><b>Unlocks</b><br>A celebration when you hit a goal</td>
+  </tr>
+</table>
+
 ## ✨ Features
 
 ### 📚 Shelf
