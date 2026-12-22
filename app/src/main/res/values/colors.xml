@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ic_launcher_background">#1F6F6B</color>
+    <color name="ic_launcher_background">#000000</color>
     <color name="window_background">#FBF8F3</color>
     <color name="widget_bg">#F2FBF8F3</color>
     <color name="widget_text">#1D1B18</color>
     <color name="widget_sub">#4D4740</color>
-    <color name="widget_accent">#1F6F6B</color>
+    <color name="widget_accent">#000000</color>
     <color name="widget_on_accent">#FFFFFF</color>
     <color name="widget_gold">#E2A93B</color>
     <color name="widget_track">#E5DFD5</color>
