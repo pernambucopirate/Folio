@@ -30,10 +30,19 @@ focus mode that keeps your phone from stealing your reading time.
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Home"><br><b>Home</b><br>Streak, daily goal and reading now</td>
     <td align="center"><img src="docs/screenshots/shelf.png" width="200" alt="Shelf"><br><b>Shelf</b><br>Covers, progress and filters</td>
-    <td align="center"><img src="docs/screenshots/book.png" width="200" alt="Book progress"><br><b>Progress</b><br>Percentage, pace and reading plan</td>
+    <td align="center"><img src="docs/screenshots/book-details.png" width="200" alt="Book details"><br><b>Book details</b><br>Dates, notes, quotes and related media</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Stats"><br><b>Stats</b><br>Top genres by pages and habits</td>
+    <td align="center"><img src="docs/screenshots/book-progress.png" width="200" alt="Progress"><br><b>Progress</b><br>Percentage, pace and reading plan</td>
+    <td align="center"><img src="docs/screenshots/book-start.png" width="200" alt="Start reading"><br><b>Start</b><br>Progress from the first page</td>
+    <td align="center"><img src="docs/screenshots/stats-overview.png" width="200" alt="Stats"><br><b>Stats</b><br>Pages, books, pace and streaks</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/stats-habits.png" width="200" alt="Habits"><br><b>Habits</b><br>Heatmap, best day and time of day</td>
+    <td align="center"><img src="docs/screenshots/stats-genres.png" width="200" alt="Genres"><br><b>Genres</b><br>Top genres by pages</td>
+    <td align="center"><img src="docs/screenshots/authors.png" width="200" alt="Authors"><br><b>Authors</b><br>Top authors, photos and records</td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/screenshots/achievements.png" width="200" alt="Achievements"><br><b>Achievements</b><br>89 badges and reader levels</td>
     <td align="center"><img src="docs/screenshots/achievement-popup.png" width="200" alt="Achievement unlocked"><br><b>Unlocks</b><br>A celebration when you hit a goal</td>
   </tr>

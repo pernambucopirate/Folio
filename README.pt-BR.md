@@ -29,10 +29,19 @@ que impede o celular de roubar o seu tempo de leitura.
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Início"><br><b>Início</b><br>Sequência, meta do dia e leituras atuais</td>
     <td align="center"><img src="docs/screenshots/shelf.png" width="200" alt="Estante"><br><b>Estante</b><br>Capas, progresso e filtros</td>
-    <td align="center"><img src="docs/screenshots/book.png" width="200" alt="Progresso"><br><b>Progresso</b><br>Porcentagem, ritmo e plano de leitura</td>
+    <td align="center"><img src="docs/screenshots/book-details.png" width="200" alt="Detalhes do livro"><br><b>Detalhes</b><br>Datas, notas, trechos e mídias relacionadas</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Estatísticas"><br><b>Estatísticas</b><br>Gêneros por páginas e hábitos</td>
+    <td align="center"><img src="docs/screenshots/book-progress.png" width="200" alt="Progresso"><br><b>Progresso</b><br>Porcentagem, ritmo e plano de leitura</td>
+    <td align="center"><img src="docs/screenshots/book-start.png" width="200" alt="Começar a ler"><br><b>Começo</b><br>Progresso desde a primeira página</td>
+    <td align="center"><img src="docs/screenshots/stats-overview.png" width="200" alt="Estatísticas"><br><b>Estatísticas</b><br>Páginas, livros, ritmo e sequências</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/stats-habits.png" width="200" alt="Hábitos"><br><b>Hábitos</b><br>Mapa de calor, melhor dia e horário</td>
+    <td align="center"><img src="docs/screenshots/stats-genres.png" width="200" alt="Gêneros"><br><b>Gêneros</b><br>Gêneros mais lidos por páginas</td>
+    <td align="center"><img src="docs/screenshots/authors.png" width="200" alt="Autores"><br><b>Autores</b><br>Autores mais lidos, fotos e recordes</td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/screenshots/achievements.png" width="200" alt="Conquistas"><br><b>Conquistas</b><br>89 medalhas e níveis de leitor</td>
     <td align="center"><img src="docs/screenshots/achievement-popup.png" width="200" alt="Conquista desbloqueada"><br><b>Desbloqueios</b><br>Uma comemoração ao atingir a meta</td>
   </tr>
